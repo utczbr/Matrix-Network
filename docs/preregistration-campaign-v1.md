@@ -9,7 +9,7 @@
 
 | Artifact | Value / Path | Enforcement Mechanism |
 | :--- | :--- | :--- |
-| **Toolchain** | Debian 12 (`6.1.0-52-amd64`), GCC `12.2.0`, OMNeT++ `6.4.0`, INET `4.7.0` (`dfe270b21f`), Python `3.11.2` (`.venv`) | `AGENTS.md`, `evidence/00_env/toolchain.txt` |
+| **Toolchain** | Debian 12 (`6.1.0-52-amd64`), GCC `12.2.0`, OMNeT++ `6.4.0`, INET `4.7.0` (`dfe270b21f`), Python `3.11.2` (`.venv`) | `evidence/00_env/toolchain.txt` |
 | **Compiled Library** | `libmatrixfactory.so`: `63dd72db2c651bb680c898e2fc208e1263521253de956ba78fe448112414acc9` (`src/` unmodified) | `--expected-lib-sha256` + manifest & resume check |
 | **Deferred C++ Optimization** | Unapplied reference patch archived at [`docs/patches/speedup_bit_identical.patch`](patches/speedup_bit_identical.patch) (`git apply --check` clean) | Not compiled into `campaign-v1` |
 | **Allocator (Tier B)** | `/usr/lib/x86_64-linux-gnu/libjemalloc.so.2` (`libjemalloc2` `5.3.0-1`): `9a2fa29d3386480f7eabdfd39e97dc5e5eeaf923cb82f7e268a3adf738ae08c6` | Mandatory `--expected-jemalloc-sha256` on pinned launches; `validate_manifest_consistency()` rejects mixed rows |
