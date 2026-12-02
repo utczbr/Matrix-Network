@@ -1,8 +1,8 @@
 # Campaign schedule and gates
 
-**Revision:** November 23, 2026
+**Revision:** November 26, 2026
 
-All pre-production gates passed in the pinned environment, and the 80-point Stage P3 validation campaign (`6,947` main-campaign runs + 3 isolated verification pilots) has been executed, audited for exact 5-outcome packet conservation, and synthesized in `report/Project Validation/main.pdf`. Expanding the 32 exploratory operating points ($N_{\mathrm{AMR}} \in \{5, 20\}$) to the full 10,560-run $R=22$ floor and executing downstream Digital Twin replay remain the remaining Phase 4 activities.
+All pre-production gates passed in the pinned environment, and the full 80-point factorial validation campaign (`10,560` strictly six-cell paired runs at uniform confirmatory $R=22$ across all `80/80` points + `23` post-hoc Cell 1 collapse seeds = `10,583` main-campaign runs + `27` isolated pilot runs, audited for exact 5-outcome packet conservation across `4,655,738,972` valid packets and `2,007` sampled `supp_maxr` verification runs) has been completed, archived at commit `c7e637d`, and synthesized in `report/Project Validation/main.pdf`. Downstream closed-loop Digital Twin replay remains the only external Phase 4 activity.
 
 ## Dependency sequence
 
